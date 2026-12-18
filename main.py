@@ -1,6 +1,7 @@
 import os
 
 # The fridge has seen everything, and now it has the family group chat.
+# Four visits, zero changes inside, one very patient appliance reporting in.
 ENTRY = """Family, logging his fourth 2 a.m. visit tonight: nothing inside has changed since visit three, but he keeps checking in case the leftovers evolved."""
 LIMIT = 180
 
